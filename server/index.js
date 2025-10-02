@@ -33,7 +33,7 @@ if (process.env.NODE_ENV === 'production') {
   // Development mode - don't serve static files, let React dev server handle it
   app.get('/{*any}', (req, res) => {
     res.json({ 
-      message: 'Delta Dental API Server is running in development mode',
+      message: 'API Server is running in development mode',
       note: 'Frontend should be served by React dev server at http://localhost:3000',
       api: `API available at http://localhost:${PORT}/api`,
       instructions: 'Run "npm run dev" to start both backend and frontend servers',
